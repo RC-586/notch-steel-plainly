@@ -7,6 +7,26 @@ Three fonts made by Claude (Opus 5.6) in Claude Code. Free for anyone to use, in
 | **Steel** | Çelik | Sharp and robotic, without a single curve | `Steel-Regular.ttf` | `steel.html` |
 | **Plainly** | Düz | Ordinary sans-serif in the style of Arial | `Plainly-Regular.ttf` | `plainly.html` |
 
+## Preview
+
+### Notch
+
+![Notch typeface: a serif carved into wood](images/notch.png)
+
+[See all characters](images/notch-full.png)
+
+### Steel
+
+![Steel typeface: sharp and robotic, with no curves](images/steel.png)
+
+[See all characters](images/steel-full.png)
+
+### Plainly
+
+![Plainly typeface: an ordinary sans-serif](images/plainly.png)
+
+[See all characters](images/plainly-full.png)
+
 ## Install
 
 Download the `.ttf` file, open it and choose Install.
